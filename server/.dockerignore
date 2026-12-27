@@ -1,0 +1,5 @@
+.env
+node_modules
+static
+tests/*-fixtures.json
+tests/*-results.json

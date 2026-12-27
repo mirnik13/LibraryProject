@@ -1,0 +1,34 @@
+
+.env
+.audit/
+.backups/
+server/.env
+client/.env
+**/node_modules/
+client/dist/
+server/tests/*-fixtures.json
+server/tests/*-results.json
+
+.tmp/
+
+# Локальные сертификаты, рабочие загрузки и результаты запуска.
+nginx/ssl/*
+!nginx/ssl/.gitkeep
+server/static/*
+*.log
+*.sql
+*.key
+*.pem
+*.pfx
+*.p12
+*.zip
+Thumbs.db
+~$*
+
+# Прежние прототипы и сторонние материалы не входят в опубликованную сборку.
+/src/
+/lab10/
+/Макулатура/
+/Новая Макулатура/*
+!/Новая Макулатура/Пояснительная_записка_Мирон_итоговая.docx
+!/Новая Макулатура/Итоговые диаграммы/
